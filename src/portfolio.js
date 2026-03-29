@@ -23,7 +23,7 @@ const greeting = {
   username: "Asif Ali",
   title: "Hi, I'm Asif Ali",
   subTitle: emoji(
-    "A CS graduate passionate about web and mobile development, possessing excellent problem-solving skills, and eager to learn new technologies to gain hands-on experience across different domains"
+    "Product-oriented Android Developer with 2.5+ years of experience building scalable mobile apps using Kotlin and MVVM architecture, with strong AI integration and end-to-end product delivery expertise."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
@@ -35,7 +35,7 @@ const greeting = {
 const socialMediaLinks = {
   github: "https://github.com/Aasif9",
   linkedin: "https://www.linkedin.com/in/asif-ali9/",
-  gmail: "asifalicse9@gmail.com",
+  gmail: "asifalidev9@gmail.com",
   gitlab: "https://leetcode.com/asifali5/",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
@@ -46,15 +46,18 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: " SOFTWARE DEVELOPER WHO WANTS TO EXPLORE DIFFERENT TECH STACK",
+  subTitle:
+    "ANDROID DEVELOPER BUILDING SCALABLE, PRODUCTION-READY MOBILE APPS",
   skills: [
     emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
+      "⚡ Build Android apps with Kotlin, MVVM, LiveData/Flow, and clean modular architecture"
     ),
-    // emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
-    // emoji(
-    //   "⚡ Integration of third party services such as Firebase"
-    //)
+    emoji(
+      "⚡ Integrate Firebase, REST APIs, offline storage, and real-time notifications for market-ready products"
+    ),
+    emoji(
+      "⚡ Develop AI-enabled features such as voice-to-task workflows and intelligent productivity tools"
+    )
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -62,60 +65,44 @@ https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
+      skillName: "Kotlin",
+      fontAwesomeClassname: "fas fa-mobile-alt"
+    },
+    {
       skillName: "Java",
       fontAwesomeClassname: "fab fa-java"
     },
     {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
+      skillName: "C++",
+      fontAwesomeClassname: "fas fa-code"
     },
     {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
+      skillName: "Android",
+      fontAwesomeClassname: "fab fa-android"
     },
     {
-      skillName: "Bootstrap5",
-      fontAwesomeClassname: "fab fa-bootstrap"
-    },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
-    {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "Angularjs",
-      fontAwesomeClassname: "fab fa-angular"
-    },
-    {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "firebase",
+      skillName: "Firebase",
       fontAwesomeClassname: "fas fa-fire"
     },
     {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
+      skillName: "Git",
+      fontAwesomeClassname: "fab fa-git-alt"
     },
     {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
+      skillName: "SQLite",
+      fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "MySQL",
+      fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "Gradle",
+      fontAwesomeClassname: "fas fa-cogs"
+    },
+    {
+      skillName: "Postman",
+      fontAwesomeClassname: "fas fa-vial"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -127,23 +114,16 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Aliah University",
-      logo: require("./assets/images/aliahLogo.png"),
-      subHeader: "B.Tech in Computer Science & Engineering",
-      duration: "July 2018 - June 2022",
-      // desc: "Participated in the research of XXX and published 3 papers.",
-      // descBullets: [
-      //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      // ]
+      schoolName: "Jadavpur University",
+      logo: require("./assets/images/harvardLogo.png"),
+      subHeader: "M.Tech in Computer Science Engineering",
+      duration: "2023 - 2026"
     },
     {
-      schoolName: "Budge Budge ST. Thomas Memorial School",
-      logo: require("./assets/images/school.jpg"),
-      subHeader: "Class 12",
-      duration: "May 2016 - June 2017",
-      // desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      // descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
+      schoolName: "Aliah University",
+      logo: require("./assets/images/aliahLogo.png"),
+      subHeader: "B.Tech in Computer Science Engineering",
+      duration: "2018 - 2022"
     }
   ]
 };
@@ -154,16 +134,16 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Programming",
+      Stack: "Android (Kotlin, MVVM, Jetpack)",
       progressPercentage: "90%"
     },
     {
-      Stack: "Frontend/Design", //Insert stack or technology you have experience in
-      progressPercentage: "80%" //Insert relative proficiency in percentage
+      Stack: "Backend Integration (Firebase, REST APIs)",
+      progressPercentage: "85%"
     },
     {
-      Stack: "Backend",
-      progressPercentage: "65%"
+      Stack: "Databases (Room, SQLite, Firestore, MySQL)",
+      progressPercentage: "80%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -175,14 +155,27 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer Trainee",
-      company: "Innofied Solutions Pvt Ltd",
-      companylogo: require("./assets/images/innofiedLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Innofied has their product AllRide Apps which specializes in fleet and delivery management solutions for transport and delivery businesses.",
+      role: "Android Developer",
+      company: "Matainja Technologies, Kolkata",
+      companylogo: require("./assets/images/programmer.svg"),
+      date: "Apr 2024 – Present",
+      desc: "Built and shipped scalable Android applications with production reliability for real users.",
       descBullets: [
-        "Designed and developed a dynamic Super Admin Dashboard with intuitive UX/UI using HTML5,CSS,Bootstrap and JavaScript.",
-        "Developd a responsive logistic page for AllRide Apps facilitating truck bookings using ReactJS.",
+        "Developed a social commerce platform with Marketplace, Crowdfunding, and Mutual Trade modules, supporting 50K+ active users.",
+        "Designed a modular data layer with Retrofit and Room for offline caching, reducing startup time by 40%.",
+        "Built a rider delivery application in Kotlin + MVVM with real-time notifications, improving delivery efficiency by 15%."
+      ]
+    },
+    {
+      role: "Software Engineer Intern",
+      company: "Innofied Solutions Pvt Ltd, Kolkata",
+      companylogo: require("./assets/images/innofiedLogo.png"),
+      date: "Aug 2023 – Dec 2023",
+      desc: "Contributed to Android product performance, modernization, and real-time communication features.",
+      descBullets: [
+        "Optimized performance using Kotlin Coroutines, reducing app launch time by 35%.",
+        "Refactored legacy Java code to Kotlin with MVVM, improving scalability and reducing complexity by 20%.",
+        "Integrated Firebase Cloud Messaging (FCM) for real-time notifications."
       ]
     },
     {
@@ -190,17 +183,7 @@ const workExperiences = {
       company: "Wipro",
       companylogo: require("./assets/images/wr.png"),
       date: "March 2023 – May 2023",
-      desc: "Developed an interactive and responsive layout using HTML, CSS and JavaScript to generate an improved user experience and ensure high-quality design and cross-browser compatibility.  Spearheaded debugging efforts to helped improve application functionality, and increased performance by optimizing page elements by 25% for faster loading times."
-
-    
-    },
-    {
-      role: "Android Development Intern",
-      company: "Spark Foundation",
-      companylogo: require("./assets/images/spark.jpg"),
-      date: "September 2022 – October 2015",
-      desc: "Rendered solid technical expertise in Android Development and core Java to develop applications based on specific client requirements.          Enhanced the quality of code and improved application performance, leading to a 14 percent reduction in bugs"
-
+      desc: "Developed interactive and responsive web layouts using HTML, CSS, and JavaScript while improving functionality through debugging and performance optimization by 25%."
     }
   ]
 };
@@ -216,33 +199,34 @@ const openSource = {
 // Some big projects you have worked on
 const bigProjects = {
   title: " Projects",
-  subtitle: "",
+  subtitle: "Some Android projects I have built",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/googleAssistant.svg"),
+      projectName: "Green Path Finder",
+      projectDesc:
+        "Android app that suggests healthier walking routes by minimizing pollution exposure using WAQI API, Maps SDK/OSM, and a Dijkstra-based routing strategy.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
+          name: "GitHub",
+          url: "https://github.com/Aasif9"
         }
-        //  you can add extra buttons here.
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/jsFramework.svg"),
+      projectName: "AI Task Planner",
+      projectDesc:
+        "Offline-first Kotlin notes app with Room DB and MVVM, enhanced with OpenAI-powered voice note conversion into structured tasks and actionable plans.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://nextu.se/"
+          name: "GitHub",
+          url: "https://github.com/Aasif9"
         }
       ]
     }
   ],
-  display: false // Set false to hide this section, defaults to true
+  display: true // Set false to hide this section, defaults to true
 };
 
 // Achievement Section
@@ -368,7 +352,7 @@ const contactInfo = {
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
   number: "+91-8240835756",
-  email_address: "asifalicse9@gmail.com"
+  email_address: "asifalidev9@gmail.com"
 };
 
 // Twitter Section
